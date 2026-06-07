@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bgDark">#0F0F13</color>
+    <color name="cardBg">#1A1A22</color>
+    <color name="colorAccent">#00E5A0</color>
+    <color name="colorConnected">#00E5A0</color>
+    <color name="colorDisconnected">#FF4D6A</color>
+    <color name="colorStart">#1E3A2F</color>
+    <color name="colorStop">#3A1E22</color>
+    <color name="textPrimary">#F0F0F5</color>
+    <color name="textMuted">#6B6B80</color>
+</resources>
